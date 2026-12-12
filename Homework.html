@@ -1,0 +1,18 @@
+<html>
+  <body
+    style="background-color:lighttpink;">
+    <h2>My Homework</h2>
+    <p>Class 9 Homework</p>
+
+    <textarea id="hw" placeholder="Yahan homework likho">
+    </textarea>
+    <br><br>
+    <button onclick="save()">Save</button>
+    <script>
+      function save (){
+      localStorage.setItem("hw",document.getElementById("hw").value);
+        alert("Homework Saved!");
+      }
+    </script>        
+    </body>
+</html>
